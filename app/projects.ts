@@ -16,6 +16,13 @@ export const projects: Project[] = [
     live: "https://getshortstory.xyz",
   },
   {
+    name: "Ribbit",
+    blurb:
+      "Natural-sounding voices are usually too big for a phone. Ribbit is a 9.4 MB English voice model, distilled from a 1.7B-parameter one, that speaks 24× faster than real time on one phone core. It's the voice of Audio Read.",
+    live: "https://huggingface.co/aryanpanwar/ribbit",
+    code: "https://github.com/aryannpanwarr/ribbit",
+  },
+  {
     name: "Audio Read",
     blurb:
       "Reading long PDFs and EPUBs on a phone is tiring. Audio Read reads them aloud over the original page, highlighting each word. No account, and nothing leaves the phone.",
